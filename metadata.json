@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PUCCI Men\u0027s Fashion",
+  "description": "Premium Men\u0027s Fashion Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
